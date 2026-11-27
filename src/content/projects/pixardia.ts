@@ -84,7 +84,7 @@ export const pixardia: Project = {
       ),
     },
   ],
-  liveUrl: null,
+  liveUrl: "https://remarkable-flexibility-production-3967cd1d.up.railway.app/en",
   logo: { src: "/images/projects/pixardia/logo.svg", width: 64, height: 64 },
   video: null,
   desktop: createScreenshots("pixardia", "desktop", [
