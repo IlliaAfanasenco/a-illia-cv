@@ -1,0 +1,192 @@
+import { l } from "../i18n/localize";
+import type { Language, RoadmapStep, SkillGroup } from "../types/content";
+
+export const skillGroups: SkillGroup[] = [
+  {
+    id: "practical",
+    label: l("Practical experience", "Praktische Erfahrung"),
+    note: l("Used in real projects", "In echten Projekten eingesetzt"),
+    skills: l(
+      [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Tailwind CSS",
+        "GSAP",
+        "Git",
+        "GitHub",
+        "Responsive development",
+        "Multilingual architecture",
+        "SVG",
+        "Web animations",
+        "AI-assisted development",
+        "Deployment workflows",
+        "Media optimization",
+      ],
+      [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Tailwind CSS",
+        "GSAP",
+        "Git",
+        "GitHub",
+        "Responsive Entwicklung",
+        "Mehrsprachige Architektur",
+        "SVG",
+        "Web-Animationen",
+        "KI-gestützte Entwicklung",
+        "Deployment-Prozesse",
+        "Medienoptimierung",
+      ],
+    ),
+  },
+  {
+    id: "learning",
+    label: l("Currently learning", "Lerne ich gerade"),
+    note: l("Studying and practising", "Lernen und üben"),
+    skills: l(
+      [
+        "Advanced JavaScript",
+        "TypeScript in depth",
+        "Node.js",
+        "REST APIs",
+        "Databases",
+        "PostgreSQL",
+        "Authentication",
+        "Software architecture",
+        "Algorithms",
+        "Data structures",
+        "Testing",
+        "Debugging",
+        "Security",
+        "Performance optimization",
+        "Computer science fundamentals",
+        "Technical terminology",
+      ],
+      [
+        "JavaScript für Fortgeschrittene",
+        "TypeScript vertieft",
+        "Node.js",
+        "REST-APIs",
+        "Datenbanken",
+        "PostgreSQL",
+        "Authentifizierung",
+        "Softwarearchitektur",
+        "Algorithmen",
+        "Datenstrukturen",
+        "Testen",
+        "Debugging",
+        "Sicherheit",
+        "Performance-Optimierung",
+        "Informatik-Grundlagen",
+        "Fachterminologie",
+      ],
+    ),
+  },
+  {
+    id: "human",
+    label: l("Human & business skills", "Mensch & Business"),
+    note: l("Built over ten years of work", "Über zehn Jahre Arbeit aufgebaut"),
+    skills: l(
+      [
+        "Entrepreneurship",
+        "Economics",
+        "Financial planning",
+        "Business strategy",
+        "Communication",
+        "Management",
+        "Leadership",
+        "Responsibility",
+        "Adaptability",
+        "Independence",
+        "Teamwork",
+        "Problem-solving",
+      ],
+      [
+        "Unternehmertum",
+        "Wirtschaft",
+        "Finanzplanung",
+        "Geschäftsstrategie",
+        "Kommunikation",
+        "Management",
+        "Führung",
+        "Verantwortung",
+        "Anpassungsfähigkeit",
+        "Selbstständigkeit",
+        "Teamarbeit",
+        "Problemlösung",
+      ],
+    ),
+  },
+];
+
+export const languages: Language[] = [
+  {
+    name: l("Ukrainian", "Ukrainisch"),
+    level: l("Native", "Muttersprache"),
+    learning: false,
+  },
+  {
+    name: l("Russian", "Russisch"),
+    level: l("Native", "Muttersprache"),
+    learning: false,
+  },
+  {
+    name: l("German", "Deutsch"),
+    level: l("B1 · Studying B2 Beruf", "B1 · Aktuell B2 Beruf"),
+    learning: true,
+  },
+  {
+    name: l("English", "Englisch"),
+    level: l("Actively learning", "Lerne aktiv"),
+    learning: true,
+  },
+  {
+    name: l("Italian", "Italienisch"),
+    level: l("Actively learning", "Lerne aktiv"),
+    learning: true,
+  },
+];
+
+const inProgress = l("In progress", "In Arbeit");
+const upcoming = l("Next", "Als Nächstes");
+
+export const roadmap: RoadmapStep[] = [
+  {
+    label: l("AI-assisted frontend developer", "KI-gestützter Frontend-Entwickler"),
+    state: "now",
+    stateLabel: l("Now", "Jetzt"),
+  },
+  {
+    label: l("Solid JavaScript / TypeScript fundamentals", "Solide JS/TS-Grundlagen"),
+    state: "progress",
+    stateLabel: inProgress,
+  },
+  {
+    label: l("Node.js & REST APIs", "Node.js & REST-APIs"),
+    state: "progress",
+    stateLabel: inProgress,
+  },
+  {
+    label: l("Databases & authentication", "Datenbanken & Authentifizierung"),
+    state: "next",
+    stateLabel: upcoming,
+  },
+  {
+    label: l("Architecture, testing, security", "Architektur, Tests, Sicherheit"),
+    state: "next",
+    stateLabel: upcoming,
+  },
+  {
+    label: l("Full-stack software engineer", "Full-Stack-Software-Engineer"),
+    state: "goal",
+    stateLabel: l("Goal", "Ziel"),
+  },
+];

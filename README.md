@@ -174,6 +174,10 @@ Change `--color-accent` once and the whole site follows.
    ]
    ```
 
+   If TikTok shows different footage than Instagram on the same day, add
+   `"version": { "title": …, "cover": …, "video": … }` to that platform's post;
+   otherwise the post uses the entry's own title and media.
+
    `cover` is a 9:16 image and `video` a short loop, both files inside `public/`
    (remote addresses are rejected; see "Video previews" below). Only `date` and
    `posts` are required. Use `"posts": []` for a confirmed day whose
@@ -233,4 +237,5 @@ npm start
 - The home page is regenerated hourly, so a static-only export is not enough.
 - Before going public: add legal pages (a German website normally needs an
   Impressum and a privacy notice), replace the temporary images and fill in contacts.
+
 # a-illia-cv
